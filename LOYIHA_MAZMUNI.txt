@@ -1,0 +1,210 @@
+================================================================================
+                    ONLINE TA'LIM PLATFORMASI - LOYIHA MAZMUNI
+================================================================================
+
+LOYIHA NOMI: Online O'quv Platformasi (Student Learning Platform)
+
+LOYIHA MAQSADI:
+Online o'qitish uchun interaktiv ta'lim platformasi yaratish. O'quvchilar 
+video darsliklar orqali o'qish, testlar orqali bilimlarini tekshirish, 
+daraja oshirish, turnirlarda qatnashish va reytingda o'z o'rnini ko'rish 
+imkoniyatiga ega bo'lishlari kerak.
+
+================================================================================
+                        ASOSIY FUNKSIYALAR (FEATURES)
+================================================================================
+
+1. STUDENT ACCOUNT TIZIMI
+   - O'quvchilar ro'yxatdan o'tishi
+   - Login/Logout funksiyasi
+   - Profil sozlamalari
+   - Parolni tiklash
+   - Profil ma'lumotlarini yangilash
+
+2. VIDEO DARSLIKLAR
+   - Video darsliklarni ko'rish
+   - Video pleer funksiyasi
+   - Darsliklar ro'yxati
+   - Darsliklar bo'yicha progress tracking
+   - Video darsliklarni tamomlaganligini saqlash
+   - Offline ko'rish imkoniyati (keyingi versiyada)
+
+3. DARJA TIZIMI (LEVEL SYSTEM)
+   
+   3.1. Daraja strukturi:
+   - 1-daraja: 10 ta test + 3 ta video darslik
+   - 2-daraja: 15 ta test + 5 ta video darslik
+   - 3-daraja: 20 ta test + 7 ta video darslik
+   - (Har bir keyingi daraja ko'proq test va videolarni o'z ichiga oladi)
+   
+   3.2. Darajaga o'tish qoidalari:
+   - O'quvchi joriy darajadagi barcha videolarni ko'rish kerak
+   - Joriy darajadagi barcha testlarni bajara olish kerak
+   - Darajaga o'tish testini 85 ball yoki undan yuqori ball bilan yakunlash kerak
+   - Faqat yuqori ball olgan o'quvchilar keyingi darajaga o'tadi
+   
+   3.3. Daraja ma'lumotlari:
+   - Har bir o'quvchining joriy darajasi
+   - Daraja progress ko'rsatkichi
+   - Keyingi darajaga o'tish uchun qancha test/video qoldi
+   - Darajaga o'tish testi natijalari
+
+4. TURNIRLAR (TOURNAMENTS)
+   - O'qituvchilar tomonidan uyushtiriladigan turnirlar
+   - O'quvchilar turnirlarga qatnashish imkoniyati
+   - Turnir ro'yxati
+   - Turnir ma'lumotlari
+   - Turnir natijalari
+   - (Keyingi versiyada: to'liq turnir tizimi, g'alaba mukofotlari, va h.k.)
+
+5. REYTING TIZIMI (RANKING SYSTEM)
+   - Barcha o'quvchilarning umumiy reytingi
+   - O'quvchilar o'z o'rnlarini ko'rishlari mumkin
+   - Reyting asosida saralash (ballar, darajalar, testlar natijasi)
+   - Top 10, Top 50, Top 100 ro'yxatlari
+   - O'quvchi profilida shaxsiy reyting o'rni
+
+6. PREMIUM KOD TIZIMI (PROMOCODE SYSTEM)
+   - Ilovada 3 xil tarif mavjud:
+     * Free (Bepul)
+     * Standard (Standart)
+     * Premium (Premium)
+   - Testdan 95 yoki 100 ball olgan o'quvchilar premium kod olishadi
+   - Premium kodlar o'quvchilar profiliga avtomatik beriladi
+   - Premium kodlar cheklangan muddatga amal qiladi
+   - Premium funksiyalarga kirish imkoniyati
+
+7. MASHQ VA TOPSHIRIQLAR (EXERCISES & ASSIGNMENTS)
+   - Mashqlar bo'limi
+   - Sinf bo'yicha topshiriqlar
+   - Topshiriqlarni bajaring
+   - Topshiriq javoblarini yuborish
+   - Topshiriq natijalarini ko'rish
+   - O'qituvchi tomonidan baholash (keyingi versiyada)
+
+================================================================================
+                        TEKNIK TALABLAR
+================================================================================
+
+BACKEND:
+- Firebase Authentication (foydalanuvchi autentifikatsiya)
+- Cloud Firestore (ma'lumotlar bazasi)
+- Firebase Storage (video fayllarni saqlash)
+- Firebase Cloud Functions (server-side logika)
+
+FRONTEND:
+- Flutter framework
+- State management (Provider yoki Riverpod)
+- Video player (video_player package)
+- UI/UX dizayn (Material Design)
+
+MA'LUMOTLAR STRUKTURASI:
+- Users Collection (Foydalanuvchilar)
+- Courses Collection (Kurslar)
+- Levels Collection (Darajalar)
+- Tests Collection (Testlar)
+- Videos Collection (Videolar)
+- Tournaments Collection (Turnirlar)
+- Rankings Collection (Reytinglar)
+- Promocodes Collection (Premium kodlar)
+- Assignments Collection (Topshiriqlar)
+
+================================================================================
+                        FOYDALANUVCHI INTERFEYSI (UI)
+================================================================================
+
+ASOSIY EKRANLAR:
+1. Kirish/Ro'yxatdan o'tish ekrani
+2. Asosiy sahifa (Home)
+3. Video darsliklar ro'yxati
+4. Video ko'rish ekrani
+5. Testlar ro'yxati
+6. Test bajarish ekrani
+7. Darajalar bo'limi
+8. Turnirlar bo'limi
+9. Reyting jadvali
+10. Profil ekrani
+11. Premium kodlar
+12. Mashq va topshiriqlar
+13. Topshiriq bajarish ekrani
+
+================================================================================
+                        ISH REJASI (DEVELOPMENT PLAN)
+================================================================================
+
+FAZA 1: ASOSIY FUNKSIYALAR
+- Foydalanuvchi autentifikatsiya tizimi
+- Asosiy UI/UX dizayn
+- Profil sozlamalari
+- Video darsliklar ko'rish
+
+FAZA 2: DARJA TIZIMI
+- Daraja tizimini yaratish
+- Testlar tizimi
+- Darajaga o'tish logikasi
+- Progress tracking
+
+FAZA 3: QO'SHIMCHA FUNKSIYALAR
+- Turnirlar bo'limi
+- Reyting tizimi
+- Premium kod tizimi
+- Mashq va topshiriqlar
+
+FAZA 4: TESTLASH VA YAKUNLASH
+- Bug fixlar
+- Performance optimizatsiya
+- UI/UX yaxshilash
+- Testlash
+
+================================================================================
+                        KUTILAYOTGAN NATIJALAR
+================================================================================
+
+- O'quvchilar video darsliklar orqali o'qishlari mumkin
+- O'quvchilar testlar orqali bilimlarini tekshirishlari mumkin
+- O'quvchilar daraja oshirib, progress qilishlari mumkin
+- O'quvchilar turnirlarda qatnashishlari mumkin
+- O'quvchilar reytingda o'z o'rnlarini ko'rishlari mumkin
+- Yuqori natijali o'quvchilar premium kodlar olishlari mumkin
+- O'quvchilar mashq va topshiriqlarni bajarishlari mumkin
+- O'qituvchilar o'quvchilarni boshqarishlari mumkin (keyingi versiyada)
+
+================================================================================
+                        XAVFSIZLIK VA PRIVACY
+================================================================================
+
+- Foydalanuvchi ma'lumotlarini xavfsiz saqlash
+- Parollarni shifrlash
+- Video kontentlarni himoya qilish
+- Foydalanuvchi ma'lumotlarini boshqalardan himoya qilish
+- GDPR va privacy qoidalariga rioya qilish
+
+================================================================================
+                        KEYINGI VERSIYALAR UCHUN REJALAR
+================================================================================
+
+- To'liq turnir tizimi
+- Live darslar
+- Chat funksiyasi (o'quvchilar va o'qituvchilar o'rtasida)
+- Certificate generatsiya (sertifikatlar)
+- Mobile app (iOS va Android)
+- Web versiya
+- Offline rejim
+- Multi-language support (ko'p tilli qo'llab-quvvatlash)
+- Payment integration (to'lov tizimi)
+
+================================================================================
+                        YAKUNIY ESKIZLAR
+================================================================================
+
+Loyiha to'liq funksional, chiroyli va foydalanuvchilar uchun qulay online 
+ta'lim platformasi bo'lishi kerak. Har bir funksiya diqqat bilan ishlab 
+chiqilishi va testlardan o'tkazilishi kerak.
+
+================================================================================
+                        MUALLIF: Development Team
+                        SANASI: 2024
+                        VERSIYA: 1.0.0
+================================================================================
+
+
