@@ -116,7 +116,7 @@ lib/
 
 1. Repositoryni klonlang:
 ```bash
-git clone <repository-url>
+git clone https://github.com/Thedarik/upgrade.git
 cd upgrade
 ```
 
