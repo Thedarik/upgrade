@@ -1,5 +1,5 @@
 name: upgrade
-description: "A new Flutter project."
+description: "Flutter education app: lessons, tests, levels, ranking."
 publish_to: 'none'
 version: 0.1.0
 
